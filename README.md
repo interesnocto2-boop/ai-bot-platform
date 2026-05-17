@@ -31,7 +31,7 @@
 ## Быстрый старт
 
 ```bash
-git clone https://github.com/asai177/ai-bot-platform
+git clone https://github.com/interesnocto2-boop/ai-bot-platform
 cd ai-bot-platform
 
 python3 -m venv venv && source venv/bin/activate
